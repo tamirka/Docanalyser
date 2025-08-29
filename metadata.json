@@ -1,0 +1,5 @@
+{
+  "name": "DocuMind AI Assistant",
+  "description": "An intelligent platform for managing and analyzing large technical documents. Upload your documents, and use the AI-powered assistant to ask questions, find information, and gain insights from the content in multiple languages.",
+  "requestFramePermissions": []
+}
